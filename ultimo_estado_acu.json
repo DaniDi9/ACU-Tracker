@@ -1,11 +1,11 @@
 {
-    "timestamp": "2026-11-28 23:45:07",
+    "timestamp": "2026-11-29 15:41:33",
     "saldos": {
         "Manager_Principal": {
             "direccion": "5CjskL7i1Kj6sfFs3nqmDDWdsKEahJjBZmAW9XEtP4QAkHNC",
-            "free": 26.925735,
+            "free": 27.338459,
             "reserved": 0.0,
-            "total": 26.925735
+            "total": 27.338459
         },
         "Core_Movil_1": {
             "direccion": "5GXvt2nJSg4612pkM2NQderzRBQrY3FnkCKCn5AEsM4GmnWg",
